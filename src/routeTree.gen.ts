@@ -10,12 +10,28 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AiCommanderRouteImport } from './routes/ai-commander'
+import { Route as CommunityRouteImport } from './routes/community'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as ReportsRouteImport } from './routes/reports'
+import { Route as ResourcesRouteImport } from './routes/resources'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as VolunteersRouteImport } from './routes/volunteers'
+import { Route as VolunteersIdRouteImport } from './routes/volunteers.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiCommanderRoute = AiCommanderRouteImport.update({
+  id: '/ai-commander',
+  path: '/ai-commander',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CommunityRoute = CommunityRouteImport.update({
+  id: '/community',
+  path: '/community',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MapRoute = MapRouteImport.update({
@@ -28,35 +44,106 @@ const ReportsRoute = ReportsRouteImport.update({
   path: '/reports',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ResourcesRoute = ResourcesRouteImport.update({
+  id: '/resources',
+  path: '/resources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VolunteersRoute = VolunteersRouteImport.update({
+  id: '/volunteers',
+  path: '/volunteers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VolunteersIdRoute = VolunteersIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => VolunteersRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/ai-commander': typeof AiCommanderRoute
+  '/community': typeof CommunityRoute
   '/map': typeof MapRoute
   '/reports': typeof ReportsRoute
+  '/resources': typeof ResourcesRoute
+  '/settings': typeof SettingsRoute
+  '/volunteers': typeof VolunteersRouteWithChildren
+  '/volunteers/$id': typeof VolunteersIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/ai-commander': typeof AiCommanderRoute
+  '/community': typeof CommunityRoute
   '/map': typeof MapRoute
   '/reports': typeof ReportsRoute
+  '/resources': typeof ResourcesRoute
+  '/settings': typeof SettingsRoute
+  '/volunteers': typeof VolunteersRouteWithChildren
+  '/volunteers/$id': typeof VolunteersIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/ai-commander': typeof AiCommanderRoute
+  '/community': typeof CommunityRoute
   '/map': typeof MapRoute
   '/reports': typeof ReportsRoute
+  '/resources': typeof ResourcesRoute
+  '/settings': typeof SettingsRoute
+  '/volunteers': typeof VolunteersRouteWithChildren
+  '/volunteers/$id': typeof VolunteersIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/map' | '/reports'
+  fullPaths:
+    | '/'
+    | '/ai-commander'
+    | '/community'
+    | '/map'
+    | '/reports'
+    | '/resources'
+    | '/settings'
+    | '/volunteers'
+    | '/volunteers/$id'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/map' | '/reports'
-  id: '__root__' | '/' | '/map' | '/reports'
+  to:
+    | '/'
+    | '/ai-commander'
+    | '/community'
+    | '/map'
+    | '/reports'
+    | '/resources'
+    | '/settings'
+    | '/volunteers'
+    | '/volunteers/$id'
+  id:
+    | '__root__'
+    | '/'
+    | '/ai-commander'
+    | '/community'
+    | '/map'
+    | '/reports'
+    | '/resources'
+    | '/settings'
+    | '/volunteers'
+    | '/volunteers/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AiCommanderRoute: typeof AiCommanderRoute
+  CommunityRoute: typeof CommunityRoute
   MapRoute: typeof MapRoute
   ReportsRoute: typeof ReportsRoute
+  ResourcesRoute: typeof ResourcesRoute
+  SettingsRoute: typeof SettingsRoute
+  VolunteersRoute: typeof VolunteersRouteWithChildren
 }
 
 declare module '@tanstack/react-router' {
@@ -66,6 +153,20 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai-commander': {
+      id: '/ai-commander'
+      path: '/ai-commander'
+      fullPath: '/ai-commander'
+      preLoaderRoute: typeof AiCommanderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/community': {
+      id: '/community'
+      path: '/community'
+      fullPath: '/community'
+      preLoaderRoute: typeof CommunityRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/map': {
@@ -82,14 +183,69 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ReportsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/resources': {
+      id: '/resources'
+      path: '/resources'
+      fullPath: '/resources'
+      preLoaderRoute: typeof ResourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/volunteers': {
+      id: '/volunteers'
+      path: '/volunteers'
+      fullPath: '/volunteers'
+      preLoaderRoute: typeof VolunteersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/volunteers/$id': {
+      id: '/volunteers/$id'
+      path: '/$id'
+      fullPath: '/volunteers/$id'
+      preLoaderRoute: typeof VolunteersIdRouteImport
+      parentRoute: typeof VolunteersRoute
+    }
   }
 }
 
+interface VolunteersRouteChildren {
+  VolunteersIdRoute: typeof VolunteersIdRoute
+}
+
+const VolunteersRouteChildren: VolunteersRouteChildren = {
+  VolunteersIdRoute: VolunteersIdRoute,
+}
+
+const VolunteersRouteWithChildren = VolunteersRoute._addFileChildren(
+  VolunteersRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AiCommanderRoute: AiCommanderRoute,
+  CommunityRoute: CommunityRoute,
   MapRoute: MapRoute,
   ReportsRoute: ReportsRoute,
+  ResourcesRoute: ResourcesRoute,
+  SettingsRoute: SettingsRoute,
+  VolunteersRoute: VolunteersRouteWithChildren,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}
