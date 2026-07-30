@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASTRAEA - Offline</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: #0B1220;
+      color: #F9FAFB;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .offline-container {
+      text-align: center;
+      max-width: 400px;
+    }
+
+    .offline-icon {
+      font-size: 64px;
+      margin-bottom: 24px;
+      opacity: 0.8;
+      animation: pulse 2s infinite;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 12px;
+      color: #F5B841;
+    }
+
+    p {
+      font-size: 14px;
+      color: #D1D5DB;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .offline-features {
+      background: #0F1729;
+      border: 1px solid #1F2937;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    .offline-features h3 {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #D1D5DB;
+      margin-bottom: 12px;
+    }
+
+    .offline-features ul {
+      list-style: none;
+      font-size: 13px;
+      color: #D1D5DB;
+    }
+
+    .offline-features li {
+      padding: 8px 0;
+      border-bottom: 1px solid #1F2937;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .offline-features li:last-child {
+      border-bottom: none;
+    }
+
+    .offline-features li::before {
+      content: "✓";
+      color: #10B981;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+
+    button {
+      background: #F5B841;
+      color: #0B1220;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: #E5A82B;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(245, 184, 65, 0.3);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 20px;
+      }
+
+      p {
+        font-size: 13px;
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        opacity: 0.8;
+      }
+      50% {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="offline-container">
+    <div class="offline-icon">📡</div>
+    <h1>You're Offline</h1>
+    <p>Check your internet connection to use all features.</p>
+
+    <div class="offline-features">
+      <h3>Available Offline</h3>
+      <ul>
+        <li>View Survival Toolkit</li>
+        <li>Emergency Numbers</li>
+        <li>Downloaded Maps</li>
+        <li>Previous Alerts</li>
+        <li>Queue Reports & Updates</li>
+      </ul>
+    </div>
+
+    <button onclick="location.reload()">Retry Connection</button>
+  </div>
+
+  <script>
+    // Register service worker if not already
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').catch(err => {
+        console.log('[App] Service Worker registration failed:', err);
+      });
+    }
+
+    // Listen for online event
+    window.addEventListener('online', () => {
+      console.log('[App] Connection restored');
+      // Attempt to reload page
+      setTimeout(() => {
+        location.reload();
+      }, 1000);
+    });
+  </script>
+</body>
+</html>

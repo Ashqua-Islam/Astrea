@@ -1,0 +1,78 @@
+{
+  "name": "ASTRAEA - Emergency Response Coordination",
+  "short_name": "ASTRAEA",
+  "description": "Disaster management platform for emergency coordination and citizen safety",
+  "start_url": "/en",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0B1220",
+  "background_color": "#F9FAFB",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["emergency", "safety", "productivity"],
+  "screenshots": [
+    {
+      "src": "/screenshot-1.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/screenshot-2.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Emergency SOS",
+      "short_name": "SOS",
+      "description": "Quickly send an emergency SOS signal",
+      "url": "/en/citizen/sos",
+      "icons": [
+        {
+          "src": "/icon-sos.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Check Safety Status",
+      "short_name": "Check-In",
+      "description": "Check in with your safety status",
+      "url": "/en/citizen/check-in",
+      "icons": [
+        {
+          "src": "/icon-checkin.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}

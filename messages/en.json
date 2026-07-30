@@ -1,0 +1,200 @@
+{
+  "common": {
+    "appName": "ASTRAEA",
+    "tagline": "Emergency Response Coordination Platform",
+    "version": "1.0.0",
+    "emergency": "Emergency",
+    "sos": "SOS",
+    "alert": "Alert",
+    "safe": "Safe",
+    "warning": "Warning",
+    "offline": "Offline Mode",
+    "online": "Online",
+    "syncing": "Syncing...",
+    "syncError": "Sync failed",
+    "loading": "Loading...",
+    "noData": "No data available",
+    "emptyState": "Nothing here yet"
+  },
+  "citizen": {
+    "navigation": {
+      "home": "Home",
+      "maps": "Maps",
+      "volunteer": "Volunteer",
+      "profile": "Profile"
+    },
+    "home": {
+      "title": "Home",
+      "emergencyNumbers": "Emergency Numbers",
+      "quickActions": "Quick Actions",
+      "reportIncident": "Report Incident",
+      "checkIn": "Check-In",
+      "survivalToolkit": "Survival Toolkit",
+      "updates": "Updates",
+      "alerts": "Alerts",
+      "familyCheck": "Family Check",
+      "latestUpdates": "Latest Updates",
+      "nearbyShelters": "Nearby Shelters",
+      "viewOnMap": "View on Map"
+    },
+    "sos": {
+      "title": "Emergency SOS",
+      "emergencyType": "Emergency Type",
+      "description": "Description",
+      "location": "Location",
+      "peopleNeedingHelp": "People Needing Help",
+      "seriouslyInjured": "Seriously Injured?",
+      "areYouTrapped": "Are You Trapped?",
+      "submitSOS": "Submit Emergency SOS",
+      "sosTypes": {
+        "medical": "Medical",
+        "fire": "Fire",
+        "flood": "Flood Rescue",
+        "earthquake": "Earthquake",
+        "landslide": "Landslide",
+        "collapse": "Building Collapse",
+        "accident": "Road Accident",
+        "cyclone": "Cyclone",
+        "other": "Other"
+      }
+    },
+    "profile": {
+      "title": "Profile",
+      "personalInfo": "Personal Information",
+      "emergencyContacts": "Emergency Contacts",
+      "medicalData": "Medical Information",
+      "activity": "Activity",
+      "settings": "Settings",
+      "language": "Language",
+      "theme": "Theme",
+      "notifications": "Notifications",
+      "privacy": "Privacy & Security",
+      "about": "About ASTRAEA"
+    },
+    "checkIn": {
+      "title": "Community Check-In",
+      "whatIsYourStatus": "What is your status?",
+      "imSafe": "I'm Safe",
+      "imSafeDesc": "Let your community know you're okay",
+      "iNeedHelp": "I Need Help",
+      "iNeedHelpDesc": "Request assistance from your community",
+      "iCanOfferHelp": "I Can Offer Help",
+      "iCanOfferHelpDesc": "Share resources or assistance you can provide",
+      "selectAllApply": "Select All That Apply",
+      "needs": {
+        "food": "Food",
+        "water": "Water",
+        "shelter": "Shelter",
+        "medicines": "Medicines",
+        "charging": "Charging",
+        "transportation": "Transportation",
+        "other": "Other"
+      }
+    },
+    "alerts": {
+      "title": "Alerts",
+      "activeAlerts": "Active Alerts",
+      "alertHistory": "Alert History",
+      "noAlerts": "No active alerts",
+      "filterBy": "Filter by severity"
+    },
+    "maps": {
+      "title": "Area Map",
+      "incidents": "Incidents",
+      "shelters": "Shelters",
+      "hospitals": "Hospitals",
+      "emergencyServices": "Emergency Services",
+      "volunteers": "Volunteers",
+      "heatmap": "Heatmap",
+      "yourLocation": "Your Location",
+      "distance": "Distance"
+    },
+    "toolkit": {
+      "title": "Survival Toolkit",
+      "during": "During",
+      "after": "After",
+      "emergencyContacts": "Emergency Contacts",
+      "safePlaces": "Safe Places",
+      "checklist": "Checklist",
+      "readMore": "Read More"
+    },
+    "volunteer": {
+      "title": "Volunteer Registration",
+      "skills": "Skills",
+      "languages": "Languages",
+      "resources": "Resources",
+      "availability": "Availability",
+      "selectSkills": "Select your skills",
+      "selectLanguages": "Select languages you speak",
+      "selectResources": "Select resources you can provide",
+      "register": "Register as Volunteer"
+    }
+  },
+  "commandCenter": {
+    "title": "Emergency Command Center",
+    "navigation": {
+      "overview": "Overview",
+      "incidents": "Incidents",
+      "resources": "Resources",
+      "analytics": "Analytics",
+      "personnel": "Personnel"
+    },
+    "dashboard": {
+      "kpis": "Key Performance Indicators",
+      "interactiveMap": "Interactive Map",
+      "aiCommanderBrief": "AI Commander Brief",
+      "sosQueue": "SOS Queue",
+      "incidentReports": "Incident Reports",
+      "resourceInventory": "Resource Inventory",
+      "volunteerManagement": "Volunteer Management",
+      "communityCheckIn": "Community Check-In",
+      "recentActivity": "Recent Activity"
+    },
+    "incidents": {
+      "title": "Incident Management",
+      "activeIncidents": "Active Incidents",
+      "closed": "Closed",
+      "assignResource": "Assign Resource",
+      "updateStatus": "Update Status",
+      "markResolved": "Mark Resolved"
+    },
+    "resources": {
+      "title": "Resource Inventory",
+      "medicalSupplies": "Medical Supplies",
+      "foodPackages": "Food Packages",
+      "waterBottles": "Water Bottles",
+      "rescueEquipment": "Rescue Equipment",
+      "shelterTents": "Shelter Tents",
+      "communicationDevices": "Communication Devices"
+    },
+    "analytics": {
+      "title": "Analytics & Reporting",
+      "statistics": "Statistics",
+      "trends": "Trends",
+      "reports": "Reports",
+      "export": "Export"
+    }
+  },
+  "pwa": {
+    "installPrompt": "Install ASTRAEA on your device",
+    "installDesc": "Access ASTRAEA from your home screen for faster access",
+    "install": "Install",
+    "cancel": "Cancel",
+    "offlineNotice": "You are currently offline. Some features may be limited.",
+    "offlineReports": "Reports will sync when connection returns",
+    "syncNow": "Sync Now",
+    "synced": "All data synced"
+  },
+  "themes": {
+    "dark": "Dark",
+    "light": "Light",
+    "auto": "Auto"
+  },
+  "errors": {
+    "networkError": "Network error. Please check your connection.",
+    "loadingError": "Failed to load data. Please try again.",
+    "submissionError": "Failed to submit. Please try again.",
+    "unauthorized": "You are not authorized to access this resource.",
+    "notFound": "The requested resource was not found."
+  }
+}

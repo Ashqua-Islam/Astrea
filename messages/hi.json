@@ -1,0 +1,200 @@
+{
+  "common": {
+    "appName": "ASTRAEA",
+    "tagline": "आपातकालीन प्रतिक्रिया समन्वय मंच",
+    "version": "1.0.0",
+    "emergency": "आपातकाल",
+    "sos": "एसओएस",
+    "alert": "सतर्कता",
+    "safe": "सुरक्षित",
+    "warning": "चेतावनी",
+    "offline": "ऑफ़लाइन मोड",
+    "online": "ऑनलाइन",
+    "syncing": "सिंक हो रहा है...",
+    "syncError": "सिंक विफल",
+    "loading": "लोड हो रहा है...",
+    "noData": "कोई डेटा उपलब्ध नहीं",
+    "emptyState": "यहां अभी कुछ नहीं है"
+  },
+  "citizen": {
+    "navigation": {
+      "home": "होम",
+      "maps": "नक्शे",
+      "volunteer": "स्वयंसेवक",
+      "profile": "प्रोफ़ाइल"
+    },
+    "home": {
+      "title": "होम",
+      "emergencyNumbers": "आपातकालीन संख्याएं",
+      "quickActions": "त्वरित कार्य",
+      "reportIncident": "घटना की रिपोर्ट करें",
+      "checkIn": "चेक-इन",
+      "survivalToolkit": "अस्तित्व टूलकिट",
+      "updates": "अपडेट",
+      "alerts": "सतर्कताएं",
+      "familyCheck": "परिवार की जांच",
+      "latestUpdates": "नवीनतम अपडेट",
+      "nearbyShelters": "पास की आश्रय स्थलें",
+      "viewOnMap": "मानचित्र पर देखें"
+    },
+    "sos": {
+      "title": "आपातकालीन एसओएस",
+      "emergencyType": "आपातकाल का प्रकार",
+      "description": "विवरण",
+      "location": "स्थान",
+      "peopleNeedingHelp": "सहायता की आवश्यकता वाले लोग",
+      "seriouslyInjured": "गंभीर रूप से घायल?",
+      "areYouTrapped": "क्या आप फंसे हुए हैं?",
+      "submitSOS": "आपातकालीन एसओएस सबमिट करें",
+      "sosTypes": {
+        "medical": "चिकित्सा",
+        "fire": "आग",
+        "flood": "बाढ़ बचाव",
+        "earthquake": "भूकंप",
+        "landslide": "भूस्खलन",
+        "collapse": "भवन का ढहना",
+        "accident": "सड़क दुर्घटना",
+        "cyclone": "चक्रवात",
+        "other": "अन्य"
+      }
+    },
+    "profile": {
+      "title": "प्रोफ़ाइल",
+      "personalInfo": "व्यक्तिगत जानकारी",
+      "emergencyContacts": "आपातकालीन संपर्क",
+      "medicalData": "चिकित्सा जानकारी",
+      "activity": "गतिविधि",
+      "settings": "सेटिंग्स",
+      "language": "भाषा",
+      "theme": "थीम",
+      "notifications": "अधिसूचनाएं",
+      "privacy": "गोपनीयता और सुरक्षा",
+      "about": "ASTRAEA के बारे में"
+    },
+    "checkIn": {
+      "title": "सामुदायिक चेक-इन",
+      "whatIsYourStatus": "आपकी स्थिति क्या है?",
+      "imSafe": "मैं सुरक्षित हूँ",
+      "imSafeDesc": "अपने समुदाय को बताएं कि आप ठीक हैं",
+      "iNeedHelp": "मुझे सहायता चाहिए",
+      "iNeedHelpDesc": "अपने समुदाय से सहायता का अनुरोध करें",
+      "iCanOfferHelp": "मैं सहायता प्रदान कर सकता हूं",
+      "iCanOfferHelpDesc": "संसाधन या सहायता साझा करें जो आप प्रदान कर सकते हैं",
+      "selectAllApply": "सभी चयनित करें जो लागू हों",
+      "needs": {
+        "food": "भोजन",
+        "water": "पानी",
+        "shelter": "आश्रय",
+        "medicines": "दवाइयां",
+        "charging": "चार्जिंग",
+        "transportation": "परिवहन",
+        "other": "अन्य"
+      }
+    },
+    "alerts": {
+      "title": "सतर्कताएं",
+      "activeAlerts": "सक्रिय सतर्कताएं",
+      "alertHistory": "सतर्कता इतिहास",
+      "noAlerts": "कोई सक्रिय सतर्कता नहीं",
+      "filterBy": "गंभीरता से फ़िल्टर करें"
+    },
+    "maps": {
+      "title": "क्षेत्र मानचित्र",
+      "incidents": "घटनाएं",
+      "shelters": "आश्रय स्थल",
+      "hospitals": "अस्पताल",
+      "emergencyServices": "आपातकालीन सेवाएं",
+      "volunteers": "स्वयंसेवक",
+      "heatmap": "हीटमैप",
+      "yourLocation": "आपका स्थान",
+      "distance": "दूरी"
+    },
+    "toolkit": {
+      "title": "अस्तित्व टूलकिट",
+      "during": "दौरान",
+      "after": "के बाद",
+      "emergencyContacts": "आपातकालीन संपर्क",
+      "safePlaces": "सुरक्षित स्थान",
+      "checklist": "चेकलिस्ट",
+      "readMore": "और पढ़ें"
+    },
+    "volunteer": {
+      "title": "स्वयंसेवक पंजीकरण",
+      "skills": "कौशल",
+      "languages": "भाषाएं",
+      "resources": "संसाधन",
+      "availability": "उपलब्धता",
+      "selectSkills": "अपने कौशल चुनें",
+      "selectLanguages": "आप जो भाषाएं बोलते हैं उन्हें चुनें",
+      "selectResources": "संसाधन चुनें जो आप प्रदान कर सकते हैं",
+      "register": "स्वयंसेवक के रूप में पंजीकृत करें"
+    }
+  },
+  "commandCenter": {
+    "title": "आपातकालीन कमांड सेंटर",
+    "navigation": {
+      "overview": "अवलोकन",
+      "incidents": "घटनाएं",
+      "resources": "संसाधन",
+      "analytics": "विश्लेषण",
+      "personnel": "कर्मचारी"
+    },
+    "dashboard": {
+      "kpis": "मुख्य प्रदर्शन सूचकांक",
+      "interactiveMap": "इंटरैक्टिव मानचित्र",
+      "aiCommanderBrief": "एआई कमांडर ब्रीफिंग",
+      "sosQueue": "एसओएस कतार",
+      "incidentReports": "घटना रिपोर्ट",
+      "resourceInventory": "संसाधन सूची",
+      "volunteerManagement": "स्वयंसेवक प्रबंधन",
+      "communityCheckIn": "सामुदायिक चेक-इन",
+      "recentActivity": "हाल की गतिविधि"
+    },
+    "incidents": {
+      "title": "घटना प्रबंधन",
+      "activeIncidents": "सक्रिय घटनाएं",
+      "closed": "बंद",
+      "assignResource": "संसाधन निर्दिष्ट करें",
+      "updateStatus": "स्थिति अपडेट करें",
+      "markResolved": "हल किया हुआ चिन्हित करें"
+    },
+    "resources": {
+      "title": "संसाधन सूची",
+      "medicalSupplies": "चिकित्सा आपूर्ति",
+      "foodPackages": "खाद्य पैकेज",
+      "waterBottles": "पानी की बोतलें",
+      "rescueEquipment": "बचाव उपकरण",
+      "shelterTents": "आश्रय तम्बू",
+      "communicationDevices": "संचार उपकरण"
+    },
+    "analytics": {
+      "title": "विश्लेषण और रिपोर्टिंग",
+      "statistics": "आंकड़े",
+      "trends": "प्रवृत्तियां",
+      "reports": "रिपोर्ट",
+      "export": "निर्यात"
+    }
+  },
+  "pwa": {
+    "installPrompt": "अपने डिवाइस पर ASTRAEA इंस्टॉल करें",
+    "installDesc": "तेजी से एक्सेस के लिए अपनी होम स्क्रीन से ASTRAEA एक्सेस करें",
+    "install": "इंस्टॉल करें",
+    "cancel": "रद्द करें",
+    "offlineNotice": "आप वर्तमान में ऑफ़लाइन हैं। कुछ सुविधाएं सीमित हो सकती हैं।",
+    "offlineReports": "कनेक्शन वापस आने पर रिपोर्ट सिंक होंगी",
+    "syncNow": "अभी सिंक करें",
+    "synced": "सभी डेटा सिंक हो गया"
+  },
+  "themes": {
+    "dark": "अंधेरा",
+    "light": "प्रकाश",
+    "auto": "स्वचालित"
+  },
+  "errors": {
+    "networkError": "नेटवर्क त्रुटि। कृपया अपने कनेक्शन की जांच करें।",
+    "loadingError": "डेटा लोड करने में विफल। कृपया पुनः प्रयास करें।",
+    "submissionError": "सबमिट करने में विफल। कृपया पुनः प्रयास करें।",
+    "unauthorized": "आप इस संसाधन तक पहुंचने के लिए अधिकृत नहीं हैं।",
+    "notFound": "अनुरोधित संसाधन नहीं मिला।"
+  }
+}
