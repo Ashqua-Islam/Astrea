@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { Bell, Moon, Sun, Languages, ChevronDown, LogOut, User, Settings, WifiOff, RefreshCw } from "lucide-react";
+import { Bell, Moon, Sun, ChevronDown, LogOut, User, Settings, WifiOff, RefreshCw } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { useTheme } from "@/lib/theme";
 import { useAppState } from "@/lib/app-state";
@@ -162,8 +162,4 @@ export function TopBar() {
       </div>
     </header>
   );
-}
-
-export function Languages_() {
-  return <Languages />;
 }
