@@ -1,3 +1,6 @@
+# Astrea
+Astrea is an hybrid AI - powered emergency survival assistant. Instead of overwhelming users with articles ,it understand their current situations and provides immediate, step by step guidance. someone is trapped in a flood, responding to a fire, helping an injured person, Astrea delivers the right action ,even without an internet connection.
+
 # Astrea Command
 
 Build "ASTREA Command Center" — a real-time disaster-response dashboard for district disaster-management officers, NDRF/SDRF teams, and volunteer coordinators. This is a web app only (no citizen/mobile app). Support both English and Hindi (full UI translation via a language toggle, not just labels) and both Light and Dark theme (toggle in the top bar, persisted across the session).
