@@ -15,7 +15,14 @@ import { AstreaLogo } from "./Logo";
 import { useI18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
-const items = [
+type NavItem = {
+  to: "/" | "/map" | "/reports" | "/resources" | "/volunteers" | "/community" | "/ai-commander" | "/settings";
+  key: string;
+  icon: typeof LayoutDashboard;
+  exact?: boolean;
+};
+
+const items: NavItem[] = [
   { to: "/", key: "nav.overview", icon: LayoutDashboard, exact: true },
   { to: "/map", key: "nav.map", icon: Map },
   { to: "/reports", key: "nav.reports", icon: FileText },
@@ -24,7 +31,7 @@ const items = [
   { to: "/community", key: "nav.community", icon: Users2 },
   { to: "/ai-commander", key: "nav.ai", icon: BrainCircuit },
   { to: "/settings", key: "nav.settings", icon: Settings },
-] as const;
+];
 
 export function Sidebar({
   collapsed,
